@@ -1,0 +1,75 @@
+.navbar {
+  background-color: #333; /* keep your color */
+  color: white;
+  padding: 0.5rem 0; /* thinner vertical padding */
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  left: 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+}
+
+.navbar-logo {
+  font-size: 1.4rem; /* slightly smaller */
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-menu li {
+  margin-left: 1.5rem; /* slightly less spacing */
+}
+
+.navbar-menu a {
+  color: white;
+  text-decoration: none;
+  padding: 0.3rem 0.8rem; /* smaller padding */
+  border-radius: 4px;
+  transition: background-color 0.3s;
+  font-size: 0.95rem; /* slightly smaller font */
+}
+
+.navbar-menu a:hover,
+.navbar-menu .active a {
+  background-color: #555;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar-menu {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 0.8rem; /* less margin */
+  }
+
+  .navbar-menu li {
+    margin: 0 0 0.4rem 0;
+  }
+
+  .navbar-menu a {
+    display: block;
+    width: 100%;
+  }
+}

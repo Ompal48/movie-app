@@ -1,0 +1,79 @@
+/* Hero Section */
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* full viewport height */
+  background: transparent;
+  color: white;
+  padding: 0 20px; /* horizontal padding for small screens */
+  box-sizing: border-box;
+  flex-direction: column;
+}
+
+/* Purple Welcome Box */
+.home-container {
+  text-align: center;
+  max-width: 700px;
+  width: 100%;
+  padding: 120px 20px; /* bigger height */
+  background-color: #6f42c1; /* solid purple */
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading and Paragraph */
+.home-container h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.home-container p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+/* Links / Buttons */
+.home-links {
+  display: flex;
+  justify-content: center;
+}
+
+.home-link {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.home-link:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home-container {
+    padding: 80px 15px;
+  }
+
+  .home-container h1 {
+    font-size: 2rem;
+  }
+
+  .home-container p {
+    font-size: 1rem;
+  }
+
+  .home-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+}  
